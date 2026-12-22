@@ -1,0 +1,7 @@
+*.gguf
+*.bin
+__pycache__/
+.venv/
+.pytest_cache/
+*.evtx
+outputs/

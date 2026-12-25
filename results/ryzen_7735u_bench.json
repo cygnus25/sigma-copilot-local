@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-25T20:01:17+13:00",
+  "hardware": "AMD Ryzen 7 7735U (8C/16T, CPU only, no dGPU)",
+  "ram_free_before_gb": 4.85,
+  "runtime": "Ollama (llamacpp, 100% CPU, num_ctx=4096)",
+  "model": "sigma-rlvr-3b:latest (Q4_K_M GGUF, 1840.5 MiB, sha256:669eba162a9349e8bf5cf29ebb8f0f76461fa580aa2750fe09716b629dd1645c)",
+  "ollama_ps_size_gb": 2.2,
+  "generation": {
+    "wall_s_cold": 124.03,
+    "eval_count": 562,
+    "tok_s": 5.1
+  },
+  "verification": {
+    "valid_yaml": true,
+    "valid_pysigma": true,
+    "sqlite_compiled": true,
+    "hygiene_clean": true,
+    "behavioral_predicates": 4,
+    "uuid": "4795861c-0f7a-4d9e-bb9f-378953577343"
+  },
+  "semantic_audit_findings": [
+    "Logic inversion: placed SQBFAFgA (UTF-16LE base64 for IEX) inside filter: with 'condition: selection and not filter', which would suppress the target alert.",
+    "SFT memorization / casing: hallucinated author 'Nextron Systems' and Red Canary GitHub commit URLs from SigmaHQ SFT data, and emitted 'category: Sysmon' / 'product: Windows' instead of 'category: process_creation' / 'product: windows'."
+  ]
+}

@@ -2,7 +2,7 @@
 
 Offline Detection Engineering Copilot built for a thin-and-light CPU laptop (**no GPU, no cloud credits, zero data egress**).
 
-- **Model:** `sigma-rlvr-3b` (`Qwen2.5-3B-Instruct` trained with GRPO/RLVR against `pySigma` + `NextronSystems/evtx-baseline` + `OTRF`, quantized to `Q4_K_M` GGUF, `~1.9 GB`)
+- **Model:** `sigma-rlvr-3b` (`Qwen2.5-3B-Instruct` trained with GRPO/RLVR against `pySigma` + `NextronSystems/evtx-baseline` + `OTRF`, quantized to `Q4_K_M` GGUF, `~1.9 GB` — see [MODEL_CARD.md](MODEL_CARD.md))
 - **Runtime:** Local Ollama (`http://127.0.0.1:11434`) on CPU (`Ryzen 7 7735U`, `14.8 GB` RAM)
 - **Deterministic Guardrails:** Reuses [sigma-rlvr-rocm](https://github.com/cygnus25/sigma-rlvr-rocm) (`pySigma` strict parse, `pysigma-backend-sqlite` compilation, anti-cheat hygiene audit, optional JSONL replay)
 

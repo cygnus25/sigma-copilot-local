@@ -6,7 +6,7 @@ Offline Detection Engineering Copilot built for a thin-and-light CPU laptop (**n
 - **Runtime:** Local Ollama (`http://127.0.0.1:11434`) on CPU (`Ryzen 7 7735U`, `14.8 GB` RAM)
 - **Deterministic Guardrails:** Reuses [sigma-rlvr-rocm](https://github.com/cygnus25/sigma-rlvr-rocm) (`pySigma` strict parse, `pysigma-backend-sqlite` compilation, anti-cheat hygiene audit, optional JSONL replay)
 
-![sigma-copilot-local Ryzen 7 7735U offline CPU benchmark and semantic audit](assets/sigma-copilot-local-bench.svg)
+![sigma-copilot-local Ryzen 7 7735U offline CPU benchmark and semantic audit](assets/sigma-copilot-local-bench.jpg)
 
 ## Live Ryzen 7 7735U Benchmark (Offline CPU, \$0.00)
 
